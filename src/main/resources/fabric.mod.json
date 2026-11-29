@@ -3,8 +3,8 @@
   "id": "asxar",
   "version": "${version}",
   "name": "ASXAR Client",
-  "description": "ASXAR Minecraft 1.20.1 Fabric mod — Smart TriggerBot, Legit Miss, WorldFog, TargetVisuals va dumaloq ClickGUI (UZ/RU/EN).",
-  "authors": ["ASXAR"],
+  "description": "ASXAR Minecraft 1.20.1 Fabric — Smart TriggerBot, AutoSprint Sync, Premium, Optimized FPS, Player/ChestESP, WorldFog va AspectRatio.",
+  "authors": ["Ismoilov Azam"],
   "environment": "client",
   "entrypoints": {
     "client": [

@@ -4,7 +4,10 @@
   "package": "com.asxar.client.mixin",
   "compatibilityLevel": "JAVA_17",
   "client": [
-    "BackgroundRendererMixin"
+    "BackgroundRendererMixin",
+    "GameRendererMixin",
+    "ParticleManagerMixin",
+    "TitleScreenMixin"
   ],
   "injectors": {
     "defaultRequire": 1
