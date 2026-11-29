@@ -3,7 +3,7 @@
   "id": "asxar",
   "version": "${version}",
   "name": "ASXAR Client",
-  "description": "ASXAR Minecraft 1.20.1 Fabric mod — TriggerBot, AutoSprint, TargetHUD va O'ng Shift ClickGUI menyusi.",
+  "description": "ASXAR Minecraft 1.20.1 Fabric mod — Smart TriggerBot, Legit Miss, WorldFog, TargetVisuals va dumaloq ClickGUI (UZ/RU/EN).",
   "authors": ["ASXAR"],
   "environment": "client",
   "entrypoints": {
@@ -11,6 +11,9 @@
       "com.asxar.client.AsxarClient"
     ]
   },
+  "mixins": [
+    "asxar.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.15.0",
     "minecraft": "~1.20.1",
